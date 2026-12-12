@@ -51,8 +51,8 @@ before the next form is submitted. `keep()` stands in for that delay: page A's p
 entry at a known moment. Kit's behaviour isn't changed: this only decides *when* the proxy
 becomes unreachable.
 
-In our production app the same thing happens without any of this scaffolding: about 1 run in 30
-of an end-to-end test, with no request for the query when the stale page is shown.
+In our real app the same thing happens without any of this scaffolding: about 1 run in 30 of
+an end-to-end test, with no request for the query when the stale page is shown.
 
 ## Where in kit (at 7fc7ee1)
 
